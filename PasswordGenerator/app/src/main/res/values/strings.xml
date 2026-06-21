@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Генератор паролей</string>
+
+    <string name="label_length">Длина пароля (от 6 до 20)</string>
+    <string name="label_count">Количество паролей (от 1 до 15)</string>
+    <string name="label_char_types">Включить символы:</string>
+
+    <string name="check_lowercase">Строчные буквы (a-z)</string>
+    <string name="check_uppercase">Заглавные буквы (A-Z)</string>
+    <string name="check_digits">Цифры (0-9)</string>
+    <string name="check_special">Специальные символы (!@#$%^\&amp;*)</string>
+
+    <string name="btn_generate">Сгенерировать</string>
+
+    <string name="result_placeholder">Пароли появятся здесь</string>
+    <string name="error_invalid_numbers">Введите корректные числовые значения длины и количества</string>
+</resources>
